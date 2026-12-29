@@ -18,6 +18,7 @@
 .book-switcher a:focus-visible{outline:2px solid #f6d69d;outline-offset:3px}
 @media(max-width:700px){.book-switcher{padding:7px 12px;gap:7px}.book-switcher a{flex:1;min-width:0;max-width:230px;padding:8px 9px;min-height:40px;font-size:13px}.reader{padding-top:12px}.page{width:min(100%,calc(64vh * .707),calc(64dvh * .707))}}
 @media print{.book-switcher{display:none!important}}
+@media screen and (max-width:700px){.book-switcher{gap:6px;padding:7px 8px}.book-switcher a{padding:6px 4px;min-height:44px;text-wrap:balance;overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
@@ -28,9 +29,10 @@
 <button class="fullscreen" id="fullBtn" type="button" aria-label="Ecrã inteiro" title="Ecrã inteiro"><svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button>
 <a class="contact" href="https://wa.me/351930942066" target="_blank" rel="noopener noreferrer" aria-label="Contactar Ben Beauty pelo WhatsApp: 930 942 066" title="WhatsApp 930 942 066"><svg viewBox="0 0 24 24"><path d="M20.5 11.6a8.6 8.6 0 0 1-8.6 8.6 8.4 8.4 0 0 1-4.1-1L3 20.5l1.3-4.7a8.6 8.6 0 1 1 16.2-4.2Z"/><path d="M8 8c0 3.8 2.2 6 6 7l1.8-1.6-2.6-1.2-1 1c-1.4-.7-2.1-1.4-2.7-2.8l1-1L9.2 7z"/></svg><span>Contactar</span></a>
 </div></header>
-<nav class="book-switcher" aria-label="Escolher livro Ben Beauty">
+<nav class="book-switcher" aria-label="Livros Ben Beauty e Instituto Master">
 <a href="./index.html" aria-current="page">Portefólio 2027</a>
 <a href="./index_catalogo.html">Catálogo técnico</a>
+<a href="https://instituto-master.myshopify.com" target="_blank" rel="noopener noreferrer" aria-label="Instituto Master (abre num novo separador)">Instituto Master</a>
 </nav>
 
 <div class="workspace"><aside class="toc" id="toc" aria-label="Índice do portefólio"><div class="toc-header"><h2>Índice</h2><button class="close" id="closeToc" aria-label="Fechar índice">✕</button></div><input class="search" id="search" type="search" placeholder="Procurar equipamento…" aria-label="Procurar no portefólio"><nav class="index" id="index"></nav><p class="toc-note" id="indexNote">16 páginas • Portefólio 2027</p></aside><div class="overlay" id="overlay"></div>
